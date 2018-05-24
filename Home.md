@@ -1,5 +1,13 @@
 UTVECKLINGSDAGBOK SLUTPTOJEKTET WILLIAM MATTSSON
 
+# V.21 23-05
+### Vad gick bra?
+Jag är klar med hela min mobilversion av min sida. Det enda jag saknar nu är en sida som är kompatibel med en dator. Sen är jag helt klar!
+### Vad gick mindre bra?
+Jag hade lite problem med att få till två eventuella dropdown menyer. just nu vet jag inte om jag ska ha dem eller inte, men vi ser imon på lektionen.
+### Vad ska jag göra nästa gång?
+Jag ska fixa en sida som är kompatibel med datorform, och eventuellt fixa två stycken dropdown menyer där man kan välja storlek på skorna. Sen är jag klar!
+
 # V.21 22-05
 ### Vad gick bra?
 Jag fortsätter med sidan och det går framåt. Jag blir mer nöjd. fortfarande inte fixat ett färgschema, men de kommer. Är snart klar med "om oss" sidan. Skönt
@@ -7,7 +15,17 @@ Jag fortsätter med sidan och det går framåt. Jag blir mer nöjd. fortfarande 
 jag hade lite problem med min css en stund. Det var saker som inte var där jag ville, hade "tydligen" skrivit fel.
 ### Vad ska jag göra nästa gång?
 Kämpa vidare. Inlämning denna veckan så jag kötta sista biten nu.
-# V.20
+
+# V.20 19-05
+### Vad gick bra?
+Jag lyckades bli "klar" med första sidan på min hemsida, alltså front page. jag la inte lite bilder samt en photoshopad bild. DOCK är bilderna stretchade och ser väldigt fula ut så det måste jag fixa. Men jag tänker att jag löser det när sidan börjar forma sig.
+### Vad gick mindre bra?
+Det knepiga idag var att få mina bilder att passa in först. men det visade sig att det var jag som skrev fel, rookie misstake. 
+### Vad ska jag göra nästa gång?
+Börja tänka lite på hur ska få sidan att se lite roligare ut. Jag behöver ett lite bättre färgschema känner jag.
+
+
+# V.20 18-05
 ### Vad gick bra?
 Jag lyckades bli "klar" med första sidan på min hemsida, alltså front page. jag la inte lite bilder samt en photoshopad bild. DOCK är bilderna stretchade och ser väldigt fula ut så det måste jag fixa. Men jag tänker att jag löser det när sidan börjar forma sig.
 ### Vad gick mindre bra?
