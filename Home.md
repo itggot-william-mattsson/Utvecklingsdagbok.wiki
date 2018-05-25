@@ -1,4 +1,11 @@
 UTVECKLINGSDAGBOK SLUTPTOJEKTET WILLIAM MATTSSON
+# V.21 24-05
+### Vad gick bra?
+Det gick bra med att göra en sida som såg ut som jag ville för datoranpassning, men då förstördes mina sidor för mobilversionen.
+### Vad gick mindre bra?
+Allt gick dåligt. Jag trodde jag hade löst mitt problem och att jag var helt klar. Men när jag skulle dubbelkolla så att allt såg bra ut, så va allt förstört tyvärr.
+### Vad ska jag göra nästa gång?
+Detta är ju sista tillfället vi får jobba med vårt projekt och det är även inlämning idag. Men när jag kommer hem måste jag snabbt göra en version som är kompatibel med datorversion.
 
 # V.21 23-05
 ### Vad gick bra?
