@@ -1,6 +1,14 @@
 UTVECKLINGSDAGBOK SLUTPTOJEKTET WILLIAM MATTSSON
 # V.21 24-05
 ### Vad gick bra?
+Jag lyckades göra klart hela sidan, både för mobil och desktop. 
+### Vad gick mindre bra?
+Designen på sidan blev inte riktigt som jag tänkte från första början. Så det är väl de som gick mindre bra.
+### Vad ska jag göra nästa gång?
+Nu är hemsidan klar och allt är fixat. Så nu är det klart! Väldigt rolig kurs, över förväntan för min del!
+
+# V.21 24-05
+### Vad gick bra?
 Det gick bra med att göra en sida som såg ut som jag ville för datoranpassning, men då förstördes mina sidor för mobilversionen.
 ### Vad gick mindre bra?
 Allt gick dåligt. Jag trodde jag hade löst mitt problem och att jag var helt klar. Men när jag skulle dubbelkolla så att allt såg bra ut, så va allt förstört tyvärr.
